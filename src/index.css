@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌈 Animated gradient background */
+@keyframes gradientMove {
+
+  0%,
+  100% {
+    transform: translateX(0%);
+  }
+
+  50% {
+    transform: translateX(50%);
+  }
+}
+
+.animate-gradient {
+  animation: gradientMove 8s ease infinite;
+}
+
+/* 🌀 Slow rotation for neon border */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 10s linear infinite;
+}
+
+/* 💫 Soft glow pulse */
+@keyframes glowPulse {
+
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+  }
+
+  50% {
+    box-shadow: 0 0 40px rgba(236, 72, 153, 0.7);
+  }
+}
+
+.glow {
+  animation: glowPulse 2s ease-in-out infinite;
+}
